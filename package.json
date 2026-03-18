@@ -1,0 +1,23 @@
+{
+  "name": "crypto-signals",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "bot": "node bot.mjs",
+    "dev": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "node-cron": "^4.2.1",
+    "technicalindicators": "^3.1.0",
+    "telegraf": "^4.16.3",
+    "ws": "^8.19.0"
+  }
+}
